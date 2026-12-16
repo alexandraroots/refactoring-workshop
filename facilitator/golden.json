@@ -1,0 +1,726 @@
+{
+ "checkout": {
+  "empty_list": null,
+  "none_order": null,
+  "price_as_numeric_string": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 201.0
+    }
+   ],
+   "subtotal": 201.0,
+   "discount_pct": 0,
+   "discounted": 201.0,
+   "tax": 40.2,
+   "shipping": 300,
+   "total": 541.2
+  },
+  "price_as_garbage": null,
+  "negative_price": null,
+  "zero_qty": null,
+  "unknown_customer_type": null,
+  "simple_regular_ru": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 1000
+    }
+   ],
+   "subtotal": 1000,
+   "discount_pct": 0,
+   "discounted": 1000.0,
+   "tax": 200.0,
+   "shipping": 300,
+   "total": 1500.0
+  },
+  "books_and_other_ru": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "B",
+     "category": "books",
+     "total": 800
+    },
+    {
+     "sku": "C",
+     "category": "other",
+     "total": 250
+    }
+   ],
+   "subtotal": 1050,
+   "discount_pct": 0,
+   "discounted": 1050.0,
+   "tax": 130.0,
+   "shipping": 300,
+   "total": 1480.0
+  },
+  "regular_loyal_discount": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 2000
+    }
+   ],
+   "subtotal": 2000,
+   "discount_pct": 3,
+   "discounted": 1940.0,
+   "tax": 388.0,
+   "shipping": 300,
+   "total": 2628.0
+  },
+  "regular_missing_orders_count": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 1000
+    }
+   ],
+   "subtotal": 1000,
+   "discount_pct": 0,
+   "discounted": 1000.0,
+   "tax": 200.0,
+   "shipping": 300,
+   "total": 1500.0
+  },
+  "missing_country_defaults_ru": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 1000
+    }
+   ],
+   "subtotal": 1000,
+   "discount_pct": 0,
+   "discounted": 1000.0,
+   "tax": 200.0,
+   "shipping": 300,
+   "total": 1500.0
+  },
+  "vip_basic": {
+   "country": "RU",
+   "customer_type": "vip",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 2000
+    }
+   ],
+   "subtotal": 2000,
+   "discount_pct": 5,
+   "discounted": 1900.0,
+   "tax": 380.0,
+   "shipping": 150.0,
+   "total": 2430.0
+  },
+  "vip_veteran_save10": {
+   "country": "RU",
+   "customer_type": "vip",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 4000
+    }
+   ],
+   "subtotal": 4000,
+   "discount_pct": 20,
+   "discounted": 3200.0,
+   "tax": 640.0,
+   "shipping": 150.0,
+   "total": 3990.0
+  },
+  "vip_veteran_exactly_50": {
+   "country": "RU",
+   "customer_type": "vip",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 4000
+    }
+   ],
+   "subtotal": 4000,
+   "discount_pct": 5,
+   "discounted": 3800.0,
+   "tax": 760.0,
+   "shipping": 150.0,
+   "total": 4710.0
+  },
+  "employee_basic": {
+   "country": "RU",
+   "customer_type": "employee",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "electronics",
+     "total": 3000
+    }
+   ],
+   "subtotal": 3000,
+   "discount_pct": 20,
+   "discounted": 2400.0,
+   "tax": 480.0,
+   "shipping": 300,
+   "total": 3180.0
+  },
+  "employee_save10_ignored": {
+   "country": "RU",
+   "customer_type": "employee",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 3000
+    }
+   ],
+   "subtotal": 3000,
+   "discount_pct": 20,
+   "discounted": 2400.0,
+   "tax": 480.0,
+   "shipping": 300,
+   "total": 3180.0
+  },
+  "employee_save15_cap": {
+   "country": "RU",
+   "customer_type": "employee",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 4000
+    }
+   ],
+   "subtotal": 4000,
+   "discount_pct": 25,
+   "discounted": 3000.0,
+   "tax": 600.0,
+   "shipping": 300,
+   "total": 3900.0
+  },
+  "vip_veteran_save15_exact_cap": {
+   "country": "RU",
+   "customer_type": "vip",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 4000
+    }
+   ],
+   "subtotal": 4000,
+   "discount_pct": 25,
+   "discounted": 3000.0,
+   "tax": 600.0,
+   "shipping": 150.0,
+   "total": 3750.0
+  },
+  "regular_save15_below_threshold": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 3000
+    }
+   ],
+   "subtotal": 3000,
+   "discount_pct": 0,
+   "discounted": 3000.0,
+   "tax": 600.0,
+   "shipping": 300,
+   "total": 3900.0
+  },
+  "regular_save15_above_threshold": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 3000.01
+    }
+   ],
+   "subtotal": 3000.01,
+   "discount_pct": 15,
+   "discounted": 2550.01,
+   "tax": 510.0,
+   "shipping": 300,
+   "total": 3360.01
+  },
+  "unknown_promo": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 1000
+    }
+   ],
+   "subtotal": 1000,
+   "discount_pct": 0,
+   "discounted": 1000.0,
+   "tax": 200.0,
+   "shipping": 300,
+   "total": 1500.0
+  },
+  "freeship_promo": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 100
+    }
+   ],
+   "subtotal": 100,
+   "discount_pct": 0,
+   "discounted": 100.0,
+   "tax": 20.0,
+   "shipping": 0,
+   "total": 120.0
+  },
+  "bulk_qty_9": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 900
+    }
+   ],
+   "subtotal": 900,
+   "discount_pct": 0,
+   "discounted": 900.0,
+   "tax": 180.0,
+   "shipping": 300,
+   "total": 1380.0
+  },
+  "bulk_qty_10": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 930.0
+    }
+   ],
+   "subtotal": 930.0,
+   "discount_pct": 0,
+   "discounted": 930.0,
+   "tax": 186.0,
+   "shipping": 300,
+   "total": 1416.0
+  },
+  "books_qty_5_ru": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "B",
+     "category": "books",
+     "total": 475.0
+    }
+   ],
+   "subtotal": 475.0,
+   "discount_pct": 0,
+   "discounted": 475.0,
+   "tax": 47.5,
+   "shipping": 300,
+   "total": 822.5
+  },
+  "books_qty_10_both_rules": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "B",
+     "category": "books",
+     "total": 930.0
+    }
+   ],
+   "subtotal": 930.0,
+   "discount_pct": 0,
+   "discounted": 930.0,
+   "tax": 93.0,
+   "shipping": 300,
+   "total": 1323.0
+  },
+  "electronics_regular": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "E",
+     "category": "electronics",
+     "total": 9700.0
+    }
+   ],
+   "subtotal": 9700.0,
+   "discount_pct": 0,
+   "discounted": 9700.0,
+   "tax": 1940.0,
+   "shipping": 0,
+   "total": 11640.0
+  },
+  "kz_tax_and_shipping": {
+   "country": "KZ",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 1000
+    }
+   ],
+   "subtotal": 1000,
+   "discount_pct": 0,
+   "discounted": 1000.0,
+   "tax": 120.0,
+   "shipping": 700,
+   "total": 1820.0
+  },
+  "by_tax_and_shipping": {
+   "country": "BY",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 1000
+    }
+   ],
+   "subtotal": 1000,
+   "discount_pct": 0,
+   "discounted": 1000.0,
+   "tax": 200.0,
+   "shipping": 500,
+   "total": 1700.0
+  },
+  "unknown_country": {
+   "country": "US",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 1000
+    }
+   ],
+   "subtotal": 1000,
+   "discount_pct": 0,
+   "discounted": 1000.0,
+   "tax": 0.0,
+   "shipping": 1500,
+   "total": 2500.0
+  },
+  "vip_half_shipping_kz": {
+   "country": "KZ",
+   "customer_type": "vip",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 1000
+    }
+   ],
+   "subtotal": 1000,
+   "discount_pct": 5,
+   "discounted": 950.0,
+   "tax": 114.0,
+   "shipping": 350.0,
+   "total": 1414.0
+  },
+  "threshold_uses_discounted_not_subtotal": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 5100
+    }
+   ],
+   "subtotal": 5100,
+   "discount_pct": 10,
+   "discounted": 4590.0,
+   "tax": 918.0,
+   "shipping": 300,
+   "total": 5808.0
+  },
+  "threshold_exactly_5000": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 5000
+    }
+   ],
+   "subtotal": 5000,
+   "discount_pct": 0,
+   "discounted": 5000.0,
+   "tax": 1000.0,
+   "shipping": 0,
+   "total": 6000.0
+  },
+  "threshold_just_below_5000": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 4999.99
+    }
+   ],
+   "subtotal": 4999.99,
+   "discount_pct": 0,
+   "discounted": 4999.99,
+   "tax": 1000.0,
+   "shipping": 300,
+   "total": 6299.99
+  },
+  "rounding_half_cent_line": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 2.67
+    }
+   ],
+   "subtotal": 2.67,
+   "discount_pct": 0,
+   "discounted": 2.67,
+   "tax": 0.53,
+   "shipping": 300,
+   "total": 303.2
+  },
+  "rounding_many_small_lines": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 0.3
+    },
+    {
+     "sku": "B",
+     "category": "other",
+     "total": 0.6
+    },
+    {
+     "sku": "C",
+     "category": "other",
+     "total": 59.97
+    }
+   ],
+   "subtotal": 60.87,
+   "discount_pct": 0,
+   "discounted": 60.87,
+   "tax": 12.17,
+   "shipping": 300,
+   "total": 373.04
+  },
+  "rounding_tax_accumulation": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "books",
+     "total": 99.99
+    },
+    {
+     "sku": "B",
+     "category": "other",
+     "total": 104.79
+    },
+    {
+     "sku": "C",
+     "category": "books",
+     "total": 9.99
+    }
+   ],
+   "subtotal": 214.77,
+   "discount_pct": 0,
+   "discounted": 214.77,
+   "tax": 31.96,
+   "shipping": 300,
+   "total": 546.73
+  },
+  "zero_price_item": {
+   "country": "RU",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "A",
+     "category": "other",
+     "total": 0
+    }
+   ],
+   "subtotal": 0,
+   "discount_pct": 0,
+   "discounted": 0.0,
+   "tax": 0.0,
+   "shipping": 300,
+   "total": 300.0
+  },
+  "mixed_big_order": {
+   "country": "RU",
+   "customer_type": "vip",
+   "lines": [
+    {
+     "sku": "E",
+     "category": "electronics",
+     "total": 14550.0
+    },
+    {
+     "sku": "B",
+     "category": "books",
+     "total": 1995.0
+    },
+    {
+     "sku": "O",
+     "category": "other",
+     "total": 556.88
+    }
+   ],
+   "subtotal": 17101.88,
+   "discount_pct": 20,
+   "discounted": 13681.5,
+   "tax": 2576.7,
+   "shipping": 0,
+   "total": 16258.2
+  },
+  "mixed_big_order_kz": {
+   "country": "KZ",
+   "customer_type": "regular",
+   "lines": [
+    {
+     "sku": "E",
+     "category": "electronics",
+     "total": 14550.0
+    },
+    {
+     "sku": "B",
+     "category": "books",
+     "total": 1995.0
+    },
+    {
+     "sku": "O",
+     "category": "other",
+     "total": 556.88
+    }
+   ],
+   "subtotal": 17101.88,
+   "discount_pct": 18,
+   "discounted": 14023.54,
+   "tax": 1682.82,
+   "shipping": 0,
+   "total": 15706.36
+  }
+ },
+ "report": [
+  {
+   "names": [
+    "simple_regular_ru",
+    "books_and_other_ru",
+    "vip_basic",
+    "kz_tax_and_shipping",
+    "empty_list"
+   ],
+   "expected": {
+    "count": 4,
+    "revenue": 7230.0,
+    "by_country": {
+     "RU": 5410.0,
+     "KZ": 1820.0
+    },
+    "by_type": {
+     "regular": 4800.0,
+     "vip": 2430.0
+    },
+    "top_sku": "A"
+   }
+  },
+  {
+   "names": [
+    "employee_basic",
+    "mixed_big_order",
+    "mixed_big_order_kz",
+    "by_tax_and_shipping",
+    "unknown_country"
+   ],
+   "expected": {
+    "count": 5,
+    "revenue": 39344.56,
+    "by_country": {
+     "RU": 19438.2,
+     "KZ": 15706.36,
+     "BY": 1700.0,
+     "US": 2500.0
+    },
+    "by_type": {
+     "employee": 3180.0,
+     "vip": 16258.2,
+     "regular": 19906.36
+    },
+    "top_sku": "E"
+   }
+  },
+  {
+   "names": [
+    "simple_regular_ru",
+    "simple_regular_ru"
+   ],
+   "expected": {
+    "count": 2,
+    "revenue": 3000.0,
+    "by_country": {
+     "RU": 3000.0
+    },
+    "by_type": {
+     "regular": 3000.0
+    },
+    "top_sku": "A"
+   }
+  },
+  {
+   "names": [],
+   "expected": {
+    "count": 0,
+    "revenue": 0,
+    "by_country": {},
+    "by_type": {},
+    "top_sku": null
+   }
+  }
+ ]
+}
