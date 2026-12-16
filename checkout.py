@@ -1,6 +1,3 @@
-import time
-import random
-
 ORDER_COUNTER = 0
 ORDER_LOG = []
 
