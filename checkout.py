@@ -1,37 +1,33 @@
-import time
-import random
-
-ORDER_COUNTER = 0
-ORDER_LOG = []
-
-
-def checkout(order, customer, promo=None, log=[]):
-    global ORDER_COUNTER
-    ORDER_COUNTER = ORDER_COUNTER + 1
-
-    # --- проверка входных данных ---
+def validate_order(order, customer):
+    """
+    проверка входных данных
+    """
     if order == None or len(order) == 0:
         print("Empty order")
-        return None
+        return False
     for it in order:
         if not isinstance(it["price"], (int, float)):
             try:
                 it["price"] = float(it["price"])
             except:
                 print("Bad price for " + it["sku"])
-                return None
+                return False
         if it["price"] < 0:
             print("Negative price for " + it["sku"])
-            return None
+            return False
         if it["qty"] <= 0:
             print("Bad qty for " + it["sku"])
-            return None
+            return False
     if customer["type"] not in ("regular", "vip", "employee"):
         print("Unknown customer type " + customer["type"])
-        return None
-    country = customer.get("country", "RU")
+        return False
+    return True
 
-    # --- позиции заказа ---
+
+def calculate_subtotal(order, customer):
+    """
+    Расчёт стоимости позиций заказа
+    """
     subtotal = 0
     lines = []
     for it in order:
@@ -46,6 +42,19 @@ def checkout(order, customer, promo=None, log=[]):
         line = round(line, 2)
         lines.append({"sku": it["sku"], "category": cat, "total": line})
         subtotal = subtotal + line
+    return subtotal, lines
+
+def checkout(order, customer, promo=None, log=None, order_counter=1):
+    if not validate_order(order, customer):
+        return None
+    
+    if log is None:
+        log = []
+
+    country = customer.get("country", "RU")
+
+    
+    subtotal, lines = calculate_subtotal(order, customer)
 
     # --- скидка клиента ---
     pct = 0
@@ -116,7 +125,7 @@ def checkout(order, customer, promo=None, log=[]):
     total = round(discounted + tax + shipping, 2)
 
     # --- вывод и журнал ---
-    print("Order #" + str(ORDER_COUNTER))
+    print("Order #" + str(order_counter))
     for l in lines:
         print("  " + l["sku"] + ": " + str(l["total"]))
     print("Subtotal: " + str(round(subtotal, 2)))
@@ -124,11 +133,10 @@ def checkout(order, customer, promo=None, log=[]):
     print("Tax: " + str(tax))
     print("Shipping: " + str(shipping))
     print("TOTAL: " + str(total))
-    ORDER_LOG.append(ORDER_COUNTER)
-    log.append(ORDER_COUNTER)
+    log.append(order_counter)
 
     result = {
-        "id": ORDER_COUNTER,
+        "id": order_counter,
         "country": country,
         "customer_type": customer["type"],
         "lines": lines,
