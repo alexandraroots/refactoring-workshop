@@ -5,9 +5,12 @@ ORDER_COUNTER = 0
 ORDER_LOG = []
 
 
-def checkout(order, customer, promo=None, log=[]):
+def checkout(order, customer, promo=None, log=None):
     global ORDER_COUNTER
     ORDER_COUNTER = ORDER_COUNTER + 1
+
+    if log is None:
+        log = []
 
     # --- проверка входных данных ---
     if order == None or len(order) == 0:

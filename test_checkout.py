@@ -68,3 +68,20 @@ def test_negative_price_is_rejected():
     order = [{"sku": "A", "price": -5, "qty": 1}]
 
     assert checkout.checkout(order, make_customer()) is None
+
+
+def test_custom_log():
+    order = [{"sku": "A", "price": 100, "qty": 1}]
+    log = []
+
+    result = checkout.checkout(order, make_customer(), log=log)
+
+    assert log == [result["id"]]
+
+
+def test_checkout_without_log():
+    order = [{"sku": "A", "price": 100, "qty": 1}]
+
+    result = checkout.checkout(order, make_customer())
+
+    assert result is not None
