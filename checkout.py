@@ -1,10 +1,4 @@
-ORDER_COUNTER = 0
-ORDER_LOG = []
-
-
-def checkout(order, customer, promo=None, log=None):
-    global ORDER_COUNTER
-    ORDER_COUNTER = ORDER_COUNTER + 1
+def checkout(order, customer, promo=None, log=None, order_counter=1):
 
     if log is None:
         log = []
@@ -116,7 +110,7 @@ def checkout(order, customer, promo=None, log=None):
     total = round(discounted + tax + shipping, 2)
 
     # --- вывод и журнал ---
-    print("Order #" + str(ORDER_COUNTER))
+    print("Order #" + str(order_counter))
     for l in lines:
         print("  " + l["sku"] + ": " + str(l["total"]))
     print("Subtotal: " + str(round(subtotal, 2)))
@@ -124,11 +118,10 @@ def checkout(order, customer, promo=None, log=None):
     print("Tax: " + str(tax))
     print("Shipping: " + str(shipping))
     print("TOTAL: " + str(total))
-    ORDER_LOG.append(ORDER_COUNTER)
-    log.append(ORDER_COUNTER)
+    log.append(order_counter)
 
     result = {
-        "id": ORDER_COUNTER,
+        "id": order_counter,
         "country": country,
         "customer_type": customer["type"],
         "lines": lines,
